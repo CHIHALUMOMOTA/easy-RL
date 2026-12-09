@@ -1,0 +1,30 @@
+# 字节码和缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 打包产物
+build/
+dist/
+*.egg-info/
+
+# 测试和覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 环境变量
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# 系统文件
+.DS_Store
+*.pdf
